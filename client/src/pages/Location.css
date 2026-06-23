@@ -1,0 +1,21 @@
+.ribbon{
+    background-color: rgba(255, 214, 127, 0.712);
+    padding: 0.5em;
+    margin: 1em 0;
+    
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+}
+
+.ribbon img{
+    height: 100px;
+    aspect-ratio: 1/1;
+    object-fit: cover;
+}
+
+.loc-details {
+    text-align: left;
+    font-size: 0.9em;
+    padding: 0 1em;
+}

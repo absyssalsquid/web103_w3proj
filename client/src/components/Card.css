@@ -1,0 +1,26 @@
+.Card{
+  border: 1px solid;
+  border-radius: 5px;
+  margin: 1%;
+  position: relative;
+  max-width: 320px;
+}
+
+.Card img {
+  width: 100%;
+    aspect-ratio: 4/3;
+  border-radius: 5px 5px 0 0;
+  border: none;
+  object-fit: cover;
+}
+
+.Card .text{
+  padding: 0.5em;
+}
+
+.Card p{
+  margin: 0;
+  font-style: italic;
+  font-size: 0.9em;
+}
+

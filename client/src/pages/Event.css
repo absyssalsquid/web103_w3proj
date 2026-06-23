@@ -1,0 +1,25 @@
+.event-page {
+    text-align: left;
+}
+
+.event-page img.splash{
+    object-fit: cover;
+    width: 100%;
+    aspect-ratio: 5/3;
+}
+
+
+.event-page .text{
+    margin: 0.5em 1em;
+}
+
+.event-page .title{
+    margin: .5em 0;
+    font-size: 2em;
+}
+
+.event-page .event-details{
+    margin: .5em 0;
+    font-style: italic;
+}
+

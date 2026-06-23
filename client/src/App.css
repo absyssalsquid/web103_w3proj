@@ -1,0 +1,92 @@
+@import url('https://fonts.googleapis.com/css2?family=Bokor&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Grenze:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Pirata+One&display=swap');
+
+body{
+  --font-ornate: "Pirata One", system-ui, serif;
+  --brown: rgba(31, 18, 11, 0.925);
+  --red: rgba(207, 18, 18, 0.8);
+  background-color: antiquewhite;
+  color: var(--brown);
+}
+
+
+a{
+  text-decoration: none;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+.navbar{
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    background-color: rgb(15, 15, 34);
+    border-bottom: 2px solid rgb(147, 118, 51);
+}
+
+.navbar-logo{
+    padding: 0.2em 1em 0.2em 0.5em;
+    color: rgb(218, 167, 30);
+    text-decoration: none;
+
+    font-family: var(--font-ornate);
+    font-size: 2em;
+}
+
+.navlink{
+    padding: 0.5em 1em;
+    color: white;
+    text-decoration: none;
+}
+
+.navlink.active{
+    background-color: rgba(28, 77, 121, 0.61);
+}
+
+.card-container{
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+select{
+  margin: 0.5em 1em;
+  padding: 0.2em 0.5em;
+  background-color: white;
+  color: var(--brown);
+}
+
+ul.locations li{
+  list-style: none;
+}
+
+ul.locations li a{
+  list-style: none;
+  color: var(--red);
+}
+
+ul.locations li a:visited{
+  color: var(--red);
+}
+
+.title{
+  font-family: "Grenze", Georgia, 'Times New Roman', Times, serif;
+  font-weight: bold;
+  margin: 0;
+  font-size: 1.3em;
+  color: var(--red);
+}
+
+.strikethrough{
+  text-decoration: line-through;
+  color: gray;
+}
+
+.countdown{
+  color: rgba(165, 136, 8, 0.719);
+  font-weight: bold;
+}
